@@ -1,0 +1,19 @@
+# Paper draft (private)
+independence_failure_paper.md
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Figures (generated — run demo.py to reproduce)
+figures/
