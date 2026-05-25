@@ -4,7 +4,7 @@ Maps ARC's mean propagation failure condition (Christiano, Neyman & Xu 2022)
 onto a neural population model, providing an empirically
 grounded picture of when and how independence breaks down.
 
-## The core insight
+## Question
 
 Mean propagation fails when circuit nodes share inputs, the off-diagonal Gram entries are non-zero. But *how badly* does it fail, and under
 what conditions?
