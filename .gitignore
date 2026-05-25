@@ -15,5 +15,3 @@ env/
 # macOS
 .DS_Store
 
-# Figures (generated — run demo.py to reproduce)
-figures/
