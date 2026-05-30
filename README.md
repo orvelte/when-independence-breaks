@@ -1,4 +1,6 @@
-# The presumption of independence fails gracefully: a neural population stress-test
+# A neural population stress-test of ARC’s presumption of independence
+
+READ PAPER
 
 Maps ARC's mean propagation failure condition (Christiano, Neyman & Xu 2022)
 onto a neural population model, providing an empirically
