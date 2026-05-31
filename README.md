@@ -1,6 +1,6 @@
 # A neural population stress-test of ARC’s presumption of independence
 
-READ PAPER
+READ [PAPER](mapping_mean_prop_failure.pdf)
 
 Maps ARC's mean propagation failure condition (Christiano, Neyman & Xu 2022)
 onto a neural population model, providing an empirically
